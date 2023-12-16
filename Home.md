@@ -18,6 +18,7 @@
 |López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|	[1-10]|
 |Martín Acuña, Joaquín (https://github.com/jmartinacu)|	[1-10]|
 |Medina Durán, Alejandro (https://github.com/alejandromd)|	[1-10]|
-Enlaces de interés:
-[repositorio de código](https://github.com/EGC-23-24/decide-part-lorca)
-[sistema desplegado](https://decide-part-lorca.onrender.com/)
+
+# Enlaces de interés:
+* [repositorio de código](https://github.com/EGC-23-24/decide-part-lorca)
+* [sistema desplegado](https://decide-part-lorca.onrender.com/)
