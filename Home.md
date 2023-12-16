@@ -11,7 +11,7 @@
 |Campos Mejías, Gonzalo (https://github.com/goncammej)|	[1-10]|
 |Delgado Pallares, David (https://github.com/davdelpal1)|	[1-10]|
 |Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|	[1-10]|
-|García Berdejo, José María (https://github.com/josgarber6)|	[1-10]|
+|García Berdejo, José María (https://github.com/josgarber6)|	8|
 |García Ruíz, Manuel (https://github.com/mangarrui)|	[1-10]|
 |Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|	[1-10]|
 |Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)| [1-10]|
