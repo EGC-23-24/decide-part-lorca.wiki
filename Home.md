@@ -9,14 +9,14 @@
 |Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|	8|
 |Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|	8,5|
 |Campos Mejías, Gonzalo (https://github.com/goncammej)|	8,5|
-|Delgado Pallares, David (https://github.com/davdelpal1)|	[1-10]|
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|	[1-10]|
+|Delgado Pallares, David (https://github.com/davdelpal1)|	5|
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|	8|
 |García Berdejo, José María (https://github.com/josgarber6)|	8|
 |García Ruíz, Manuel (https://github.com/mangarrui)|	6,75|
 |Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|	10|
 |Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)| 8|
 |López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|6,5|
-|Martín Acuña, Joaquín (https://github.com/jmartinacu)|	[1-10]|
+|Martín Acuña, Joaquín (https://github.com/jmartinacu)|	8,5|
 |Medina Durán, Alejandro (https://github.com/alejandromd)|	8,5|
 
 # Enlaces de interés:
