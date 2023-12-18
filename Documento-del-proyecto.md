@@ -27,16 +27,16 @@
 
 | Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento | Descripción Breve |
 |--------------------|------------|--------------|------------------------|--------------|-------------|-------------|---------------------|
-| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|
-|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|
-|Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|
-|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|
-|García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|
-|García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|
-|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|
-|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350|5| 
-|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| |11| 
-|Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|
-|Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|
+| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|15|
+|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|21|
+|Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|13|
+|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|0|
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|11|
+|García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|
+|García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|
+|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|
+|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350|5|15| 
+|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| |11|9|
+|Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|19|
+|Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|17|
 
