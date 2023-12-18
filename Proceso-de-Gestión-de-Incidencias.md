@@ -56,17 +56,17 @@ Cuando se descarta una incidencia, se debe seguir el siguiente proceso:
 
 ### Incidencia de nueva funcionalidad
 <p align="center">
-<img  src="./images/newFeature.png">
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/newFeature.png">
 </p>
 
 ### Incidencia de error
 <p align="center">
-<img  src="./images/errorPart1.png">
-<img  src="./images/errorPart2.png">
-<img  src="./images/errorPart3.png">
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/errorPart1.png">
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/errorPart2.png">
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/errorPart3.png">
 </p>
 
 ### Incidencia de mejora
 <p align="center">
-<img  src="./images/improvement.png">  
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/improvement.png">  
 </p>
