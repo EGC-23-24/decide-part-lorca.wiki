@@ -43,3 +43,19 @@
 ## Integración con otros equipos
 
 - Los dos equipos decide-part-lorca-1 y decide-part-lorca-2 nos hemos integrado completamente donde en cada modulo se ha contribuido por parte de los dos equipos.
+
+## Resumen ejecutivo
+
+El presente trabajo tiene como objetivo presentar un proyecto de mejora de un software de votaciones que se utiliza en diferentes ámbitos y situaciones, tales como elecciones políticas, consultas ciudadanas o encuestas de opinión. El software de votaciones es una herramienta fundamental para el ejercicio de la democracia y la participación ciudadana, ya que permite expresar la voluntad de los electores y obtener los resultados de forma rápida y eficiente. Sin embargo, el software actual presenta algunas limitaciones y problemas que afectan a la calidad del servicio y a la confianza de los votantes. Entre estos problemas se encuentran los siguientes:
+
+- Bajas funciones: el software no permite el uso de distintos tipos de votaciones, teniendo, por eso, una carente modalidad a la hora de realizar una votación.
+- Escasa transparencia: el software no ofrece suficiente información sobre el proceso electoral, ni permite la verificación independiente de los resultados.
+-Diseño de interfaz de administrador desfasada: La experiencia del administrador a la hora de gestionar las votaciones mediante la interfaz de usuario no es de la más satisfactoria.
+Para solucionar estos aspectos, se propone una serie de incrementos que mejoren los problemas descritos anteriormente. Estas mejoras permitirán aumentar la confianza y la participación de los votantes, así como garantizar la integridad y la veracidad de los resultados electorales. Las mejoras propuestas son las siguientes:
+
+- Mejora de la accesibilidad: se mejorará la interfaz del sistema para adaptar el software a las necesidades y preferencias de cada votante, ofreciendo interfaces personalizadas y accesibles. 
+-Ampliación de características: Se dará soporte a mas tipos de votaciones como votación por preferencia, opción de elegir si o no, y respuesta abierta donde el votante contesta con un comentario.
+- Mejora de la transparencia: se mostrará información durante las votaciones, donde todos los actores del proceso electoral puedan acceder a la información relevante y verificar sus resultados. Además, se empleará el postprodesado de los datos para generar informes detallados y estadísticos sobre el desarrollo y el resultado del proceso electoral por cada tipo de votación.
+
+El proyecto se ha desarrollado siguiendo una metodología ágil y colaborativa, involucrando a todos los miembros de los dos grupos para mejorar un producto con mejores características, mejor accesibilidad y transaparencia. Se ha realizado un análisis de requisitos, un diseño de la arquitectura, una implementación de las funcionalidades y una evaluación de la calidad y el impacto del software. Los resultados obtenidos muestran que el software mejorado cumple con los objetivos planteados. El proyecto se ha realizado en un plazo razonable, cumpliendo con las fechas de entrega. Se concluye que el proyecto es viable y beneficioso para mejorar el sistema de votaciones.
+
