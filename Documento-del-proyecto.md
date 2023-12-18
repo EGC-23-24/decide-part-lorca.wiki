@@ -148,7 +148,7 @@ Como parte de la evolución constante de la Plataforma de Gestión de Votaciones
 
 La implementación integral de todos los tipos de votación en el Módulo Store representa un paso fundamental para garantizar la cohesión y eficiencia del sistema. Al organizar y gestionar datos diversificados de manera efectiva, esta mejora contribuye a una infraestructura robusta que respalda la complejidad y diversidad de los procesos de votación, asegurando la confiabilidad y la integridad de la información almacenada.
 
-# Vision global
+## Vision global
 
 Una visión global del proceso de desarrollo  
 
