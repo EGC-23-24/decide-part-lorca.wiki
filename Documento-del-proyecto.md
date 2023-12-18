@@ -40,3 +40,6 @@
 |Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|19|Implementación de todos los tipos de votación en el módulo store|
 |Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|17|Mostrar datos en tiempo real en visualizer|
 
+## Integración con otros equipos
+
+- Los dos equipos decide-part-lorca-1 y decide-part-lorca-2 nos hemos integrado completamente donde en cada modulo se ha contribuido por parte de los dos equipos.
