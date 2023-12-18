@@ -26,11 +26,11 @@
 
 | Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento |
 |--------------------|------------|--------------|------------------------|--------------|-------------|-------------|
-| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|15|Autenticación con redes sociales|, implementación de multiple choice en Voting y Booth|
+| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|15|Implementación de multiple choice en Voting y Booth|
 |Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|21|Impementación del comment questions en el módulo voting|
 |Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|13|Interfaz de multiple questions módulo booth|
 |Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|0|Gestión de la interfaz del censo|
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|11||
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|11|Autenticación con redes sociales|
 |García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|Implementación del voto por preferencia en el módulo Voting|
 |García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|Interfaz de listado de votaciones de cada usuario|
 |Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|configurador para el administrador|
