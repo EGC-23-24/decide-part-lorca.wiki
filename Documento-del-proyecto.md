@@ -27,16 +27,16 @@
 
 | Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento | Descripción Breve |
 |--------------------|------------|--------------|------------------------|--------------|-------------|-------------|---------------------|
-| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii) | 65 | 27 |
-|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412) | 70 | 90 |
-|Campos Mejías, Gonzalo (https://github.com/goncammej)|	70| 31 |
-|Delgado Pallares, David (https://github.com/davdelpal1)| 50 | 26 |
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)| 60 | 45 |
-|García Berdejo, José María (https://github.com/josgarber6)| 60 | 33 |
-|García Ruíz, Manuel (https://github.com/mangarrui)| 60 | 22 |
-|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|	65 | 72 |
-|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)| 60 | 24 | 
-|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)| 55 | 23 | 
-|Martín Acuña, Joaquín (https://github.com/jmartinacu)|	70 | 67 |
-|Medina Durán, Alejandro (https://github.com/alejandromd)| 60 | 53 |
+| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|
+|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|
+|Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |
+|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||
+|García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|
+|García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|
+|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|
+|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350| 
+|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| | 
+|Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|
+|Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|
 
