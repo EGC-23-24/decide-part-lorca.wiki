@@ -1,4 +1,4 @@
-<h6 align="center">Documento que contiene la estrategia de ramificación, política de commits, estrategia de pull requests, política de versionado y estructura de carpetas</h6>
+<p align="center">Documento que contiene la estrategia de ramificación, política de commits, estrategia de pull requests, política de versionado y estructura de carpetas</p>
 
 ## Tabla de Contenidos
 
