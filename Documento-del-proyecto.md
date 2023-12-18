@@ -63,9 +63,9 @@ El proyecto se ha desarrollado siguiendo una metodología ágil y colaborativa, 
 ## Descripción del sistema
 
 El sistema de votaciones es una aplicación web que tiene como objetivo facilitar la participación ciudadana en los procesos electorales de forma segura, transparente y eficiente. El sistema se compone de varios subsistemas que se encargan de diferentes aspectos del proceso electoral, desde la identificación de los votantes hasta la publicación de los resultados, pasando por el registro y el recuento de los votos. El sistema se basa en el proyecto Decide Voting, que es un software libre y abierto que ofrece una plataforma de votación electrónica basada en tecnologías innovadoras y estándares abiertos.
-1. Arquitectura del Sistema:
+1.  **Arquitectura del Sistema:**
 
-1.1. Módulos Funcionales:
+1.1.  **Módulos Funcionales:**
 
 El producto se compone de diversos módulos funcionales que abarcan áreas clave de la votación electoral. Entre ellos se incluyen:
 
