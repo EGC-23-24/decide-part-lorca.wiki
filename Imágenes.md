@@ -17,13 +17,13 @@
 ![test_access_votings_list_as_admin](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_access_votings_list_as_admin.png)
 
 ## test_complete_multiple_choice_voting
-![test_complete_multiple_choice_voting](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_complete_multiple_choice_voting.png?raw=true)
+![test_complete_multiple_choice_voting](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_complete_multiple_choice_voting.png)
 
 ## test_create_voting_from_api_ranked
-![test_create_voting_from_api_ranked](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_create_voting_from_api_ranked.png?raw=true)
+![test_create_voting_from_api_ranked](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_create_voting_from_api_ranked.png)
 
 ## test_question_option_ranked_error_str
-![test_question_option_ranked_error_str](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_question_option_ranked_error_str.png?raw=true)
+![test_question_option_ranked_error_str](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_question_option_ranked_error_str.png)
 
 ## test_update_voting_from_votings_list
-![test_update_voting_from_votings_list](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_update_voting_from_votings_list.png?raw=true)
+![test_update_voting_from_votings_list](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_update_voting_from_votings_list.png)
