@@ -148,7 +148,80 @@ Como parte de la evolución constante de la Plataforma de Gestión de Votaciones
 
 La implementación integral de todos los tipos de votación en el Módulo Store representa un paso fundamental para garantizar la cohesión y eficiencia del sistema. Al organizar y gestionar datos diversificados de manera efectiva, esta mejora contribuye a una infraestructura robusta que respalda la complejidad y diversidad de los procesos de votación, asegurando la confiabilidad y la integridad de la información almacenada.
 
-**Conclusión:**
+# Vision global
 
-La Plataforma de Gestión de Votaciones, con sus módulos funcionales mejorados, representa una solución avanzada para la organización de procesos electorales seguros y eficientes. La implementación de cambios clave ha fortalecido la seguridad, eficiencia y confiabilidad del sistema, posicionándolo como una herramienta integral para promover la transparencia y la participación activa en los procesos democráticos.
+Una visión global del proceso de desarrollo  
+
+El proceso de desarrollo de nuestro proyecto se caracterizó por un enfoque estructurado y colaborativo, utilizando diversas herramientas y métodos para garantizar la eficiencia y la calidad del software producido.  
+
+Desde la gestión de incidencias hasta la entrega y la implementación, cada fase está estrechamente integrada para garantizar un desarrollo fluido y controlado hemos utilizado diferentes tipos de pruebas para minimizar los errores posibles. 
+
+
+3.1.  **Gestión de incidencias:**
+
+Una incidencia es un problema que se ha detectado en la documentación o en el software de nuestro proyecto. En nuestro caso también puede ser tareas de implementación de nueva funcionalidad o de mejoras en el repositorio (integración continua, documentación,). 
+
+Nuestro grupo ha seguido el siguiente protocolo para gestionar incidencias. 
+
+Primero debe crearse una Issue que describa cuál es el problema del módulo o funcionalidad afectado. Tras hacerlo, se debe asignar a la persona responsable de realizar los cambios necesarios para corregir el error, además de etiquetar al equipo cuyo miembro está encargado de realizar dichos cambios, la gravedad del problema y qué de tipo de incidencia se trata (problema, mejora o nueva funcionalidad). 
+
+Una vez hecho eso, el encargado debe crear una rama fix a partir de la rama afectada por la incidencia, trabajar en la corrección y/o implementación del problema/mejora y luego crear una Pull Request hacia la rama correspondiente (puede ser develop o una épica, dependiendo de la rama origen del problema). Si la rama es una épica, el responsable podría mergear directamente la rama fix, pero si se trata de develop habría que pasar por la revisión de al menos dos compañeros más para mergear y pasar todas las pruebas lanzadas en el workflow de forma favorable (Esto es algo bligatorio en nuestro repositorio) 
+
+3.2.  **Gestión del código fuente:**
+
+Nuestro equipo ha utilizado Gitflow para la gestión del código fuente de la siguiente manera: 
+
+Se han creado ramas épicas por cada tarea de nueva funcionalidad a implementar, de forma que esas ramas épicas tenían asociadas ramas feature con los cambios de funcionalidad correspondientes y sus pruebas como estaba establecido en nuestra estrategia de ramas. 
+
+A la hora de integrar cambios, se han utilizado las pull requests de forma que se crea una solicitud de extracción cada vez que una nueva funcionalidad sea implementada correctamente para fusionarla con develop. Una vez creada, buscamos posibles errores y si no se encuentran ninguno y la aplicación funciona como debería, se requerirán dos revisores que verificaran los cambios. Para finalizar si en la integración continua no se detectan fallos, se podrá realizarla fusión de la rama.  
+
+ 
+
+Como gestor de versiones hemos utilizado git y como repositorio GitHub, donde en nuestro caso, personas de diferentes grupos han trabajado en el mismo módulo y para que esas personas pudiesen mantener ese módulo lo más actualizado posible se consideró más útil que se trabajase en un mismo repositorio llamado “decide-part-lorca”. 
+
+Cabe destacar que tenemos una política de versionado con la siguiente estructura: Mayor.Menor.Parche, donde Mayor indica cambios de funcionalidad que rompen la compatibilidad, Menor son cambios relativos a mejoras o nuevas funcionalidades que no rompen la compatibilidad y Parche indica que se han detectado pequeños bugs que han sido corregidos. 
+
+3.3.  **Gestión de pruebas:**
+
+En nuestro proyecto hemos implementado diferentes casos de prueba dependiendo del módulo a probar, aunque en general hemos realizado pruebas de vistas dinámicas usando selenium, que en algunas ocasiones se han combinado con tests de integración y de regresión para realizar una suite de prueba aún más específica teniendo siempre en cuenta los posibles casos negativos para evitar que suceda un desastre durante la ejecución de la aplicación. 
+
+Además, se han realizado tests de vistas estáticas usando la api de decide y pruebas unitarias tanto con persistencia como sin persistencia, y algunas pruebas de carga. 
+
+En cuanto a la técnica de diseño de casos de prueba, hemos realizado las pruebas en función de los casos de uso, es decir, cada método de prueba simula un caso de uso específico por tanto hemos aplicado un enfoque modular en el diseño de nuestros casos de prueba. 
+
+3.4.  **Proceso y ciclo de integración continua:**
+
+En nuestro proyecto el ciclo de integración continua se ha basado en el uso de workflows de GitHub para el lanzamiento de un job que arranca la aplicación en GitHub y ejecuta todos los tests verificando que pasen correctamente. Si los requisitos de despliegue con las dependencias fallan o los tests fallan, nos llega una notificación en la que se nos avisa de que algo no ha ido bien en la fase de integración y que tenemos que corregir esos errores para que la aplicación en su conjunto funcione correctamente. Además, hay un workflow específico que se encarga de crear una incidencia en caso de que el workflow de pruebas falle debemos modificar el archivo issues.yml.  
+
+Esos workflows los tenemos configurados en una carpeta denominada .github/workflow en la que tenemos un archivo .yml en el que residen los jobs que tenemos, que, como hemos mencionado anteriormente, están programados para lanzar la aplicación y testearla. 
+
+Cabe destacar que los workflows sólo los ejecutamos al crear una solicitud de fusión del código, añadiendo la etiqueta “ready” a la pull request. Si algo falla tendríamos que seguir el proceso de gestión de incidencias definido en nuestro proyecto. Junto al uso de codacy que ha revisado todo nuestro código automatizando el análisis. 
+
+Para finalizar el uso de celery lo utlizamos para comprar de forma asíncrona que la fecha de votación se cumple. 
+
+3.5.  **Estrategia de despliegue:**
+
+Para el despligue en local hemos usado varias herramientas. La más básica ha sido runserver del propio django con el que se puede acceder a la aplicación a través de una url como http://localhost:8000/ por ejemplo. Sin embargo, nosotros como equipo hemos conseguido desplegar en docker, vagrant y render nuestro decide; utilizando para ello algunas técnicas vistas en clase. 
+
+La estrategia de entrega se realiza mediante el uso de las releases de github. O realizando un formulario donde se especifica dónde está el código del proyecto.
+
+3.6.  **Estrategia de gestión:**
+
+La gestión de equipos en nuestro proyecto ha sido un componente esencial para el éxito y la eficiencia del desarrollo. Nos hemos apoyado en diversas estrategias y herramientas que han facilitado la colaboración, la comunicación y la toma de decisiones democráticas. 
+
+Hemos utilizado plataformas de mensajería instantánea como Discord y WhatsApp para facilitar la comunicación en tiempo real entre los miembros del equipo. Discord ha sido particularmente valioso, proporcionando canales temáticos para discutir aspectos específicos del proyecto, compartir enlaces relevantes y mantener conversaciones informales que fortalecen el sentido de comunidad dentro del equipo. WhatsApp, por otro lado, se ha utilizado para comunicaciones más urgentes o para situaciones donde la movilidad es un factor importante. 
+
+La gestión del tiempo es crucial en cualquier proyecto, y para asegurarnos de que cada miembro del equipo pueda realizar un seguimiento eficiente de sus tareas, hemos implementado la herramienta Clockify. Esta aplicación nos permite registrar el tiempo dedicado a cada tarea, proporcionando una visión clara de la carga de trabajo y ayudando en la planificación de futuras actividades. Además, Clockify facilita la generación de informes detallados sobre el tiempo invertido en diferentes aspectos del proyecto, lo que contribuye a una mejor gestión de recursos y plazos. 
+
+Reconociendo la importancia de la interacción human, hemos adoptado la práctica de realizar reuniones informales después de los laboratorios formales. Estas reuniones, no estructuradas y más relajadas, proporcionan un espacio para discusiones más personales, la resolución de dudas o problemas y la creación de un ambiente de trabajo más cohesionado 
+
+Para asegurar una colaboración efectiva y proporcionar un espacio para abordar asuntos específicos de cada grupo, hemos implementado reuniones solicitadas por cada grupo. Estas reuniones permiten que cada equipo se reúna según sus necesidades, ya sea para discutir el progreso de sus tareas, abordar desafíos específicos o planificar estrategias para futuras etapas del proyecto. Al fomentar estas reuniones específicas por grupo, se promueve una comunicación más detallada y personalizada, asegurando que cada equipo tenga la oportunidad de expresar sus inquietudes y recibir orientación según sea necesario. 
+
+
+
+ 
+
+ 
+
+
 
