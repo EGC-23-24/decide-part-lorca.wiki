@@ -27,16 +27,16 @@
 
 | Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento | Descripción Breve |
 |--------------------|------------|--------------|------------------------|--------------|-------------|-------------|---------------------|
-| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii) | 65 | 
-|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412) | 70 |
-|Campos Mejías, Gonzalo (https://github.com/goncammej)|	70|
-|Delgado Pallares, David (https://github.com/davdelpal1)| 50 |
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)| 60 |
-|García Berdejo, José María (https://github.com/josgarber6)| 60 |
-|García Ruíz, Manuel (https://github.com/mangarrui)| 60 |
-|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|	65 |
-|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)| 60 |
-|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)| 55 |
-|Martín Acuña, Joaquín (https://github.com/jmartinacu)|	70 |
-|Medina Durán, Alejandro (https://github.com/alejandromd)| 60 |
+| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii) | 65 | 27 |
+|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412) | 70 | 90 |
+|Campos Mejías, Gonzalo (https://github.com/goncammej)|	70| 31 |
+|Delgado Pallares, David (https://github.com/davdelpal1)| 50 | 26 |
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)| 60 | 45 |
+|García Berdejo, José María (https://github.com/josgarber6)| 60 | 33 |
+|García Ruíz, Manuel (https://github.com/mangarrui)| 60 | 22 |
+|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|	65 | 72 |
+|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)| 60 | 24 | 
+|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)| 55 | 23 | 
+|Martín Acuña, Joaquín (https://github.com/jmartinacu)|	70 | 67 |
+|Medina Durán, Alejandro (https://github.com/alejandromd)| 60 | 53 |
 
