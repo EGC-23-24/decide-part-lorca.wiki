@@ -33,7 +33,7 @@ Además, consideramos importante comentar que debido a que Github Actions alguna
 - **decide/voting/test_configurator_selenium.py**
 <p align="center">
 <img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_access_votings_list_as_admin.png">
-<img  src="[./images/test_update_voting_from_votings_list.png](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_update_voting_from_votings_list.png?raw=true)">
+<img  src="https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_update_voting_from_votings_list.png">
 </p>
 
 Estos tests pertenecen a una suite de pruebas de vista, ya que utilizan Selenium para simular la interacción de un usuario real con la interfaz de usuario en un navegador web. **Además, también son pruebas de persistencia, ya que almacenan información necesaria para las pruebas en la base de datos.**
@@ -56,7 +56,7 @@ Para ejecutar estas pruebas en local, es necesario ejecutar los siguientes coman
 
 - **decide/voting/tests.py**
 <p align="center">
-<img  src="[./images/test_create_voting_from_api_ranked.png](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_create_voting_from_api_ranked.png?raw=true)">
+<img  src="https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_create_voting_from_api_ranked.png">
 </p>
 Prueba la funcionalidad expuesta a través de una API, verificando las respuestas y el comportamiento ante solicitudes a la API para crear una votación por preferencia.
  <div id='id2.3'/>
@@ -65,7 +65,7 @@ Prueba la funcionalidad expuesta a través de una API, verificando las respuesta
 
 - **decide/voting/tests.py**
 <p align="center">
-<img  src="[./images/test_complete_multiple_choice_voting.png](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_complete_multiple_choice_voting.png?raw=true)">
+<img  src="https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_complete_multiple_choice_voting.png">
 </p>
 Estas pruebas verifican la interacción entre componentes más grandes del sistema, en concreto el proceso de realización de una votación de opción múltiple completa.
  <div id='id2.4'/>
@@ -74,7 +74,7 @@ Estas pruebas verifican la interacción entre componentes más grandes del siste
 
 - **decide/voting/tests.py**
 <p align="center">
-<img  src="[./images/test_question_option_ranked_error_str.png](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_question_option_ranked_error_str.png?raw=true)">
+<img  src="https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_question_option_ranked_error_str.png">
 </p>
 
 Estas pruebas se centran en funciones o métodos específicos para asegurar que cada unidad funcione correctamente. En este caso en concreto, una prueba negativa de creación de una pregunta de preferencia. **Además, también son pruebas sin persistencia, ya que no almacenan en la base de datos ninguna información**
