@@ -25,18 +25,18 @@
 
 ## Indicadores del Proyecto
 
-| Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento | Descripción Breve |
-|--------------------|------------|--------------|------------------------|--------------|-------------|-------------|---------------------|
-| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|15|
-|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|21|
-|Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|13|
-|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|0|
+| Miembro del Equipo | Horas (HH) | Commits (XX) | Líneas de Código (YY) | Pruebas (ZZ) | Issues (II) | Incremento |
+|--------------------|------------|--------------|------------------------|--------------|-------------|-------------|
+| Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|15|Autenticación con redes sociales|, implementación de multiple choice en Voting y Booth|
+|Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|21|Impementación del comment questions en el módulo voting|
+|Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|13|Interfaz de multiple questions módulo booth|
+|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|0|Gestión de la interfaz del censo|
 |Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|11|
-|García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|
-|García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|
-|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|
-|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350|5|15| 
-|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| |11|9|
-|Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|19|
-|Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|17|
+|García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|Implementación del voto por preferencia en el módulo Voting|
+|García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|Interfaz de listado de votaciones de cada usuario|
+|Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|configurador para el administrador|
+|Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350|5|15|Soportar todos los tipos de votaciones en el postprocesado|
+|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| |11|9|Implementación del voto si/no|
+|Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|19|Implementación de todos los tipos de votación en el módulo store|
+|Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|17|Mostrar datos en tiempo real en visualizer|
 
