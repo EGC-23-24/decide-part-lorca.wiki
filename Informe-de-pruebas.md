@@ -32,7 +32,7 @@ Además, consideramos importante comentar que debido a que Github Actions alguna
 
 - **decide/voting/test_configurator_selenium.py**
 <p align="center">
-<img  src="[./images/test_access_votings_list_as_admin.png](https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_access_votings_list_as_admin.png)">
+<img  src="https://raw.githubusercontent.com/EGC-23-24/decide-part-lorca/develop/doc/images/test_access_votings_list_as_admin.png">
 <img  src="[./images/test_update_voting_from_votings_list.png](https://github.com/EGC-23-24/decide-part-lorca/blob/develop/doc/images/test_update_voting_from_votings_list.png?raw=true)">
 </p>
 
