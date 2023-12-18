@@ -79,39 +79,48 @@ El producto se compone de diversos módulos funcionales que abarcan áreas clave
 -	Modulo Voting: implementa un sistema de votación. Utiliza algoritmos de consenso para registrar de manera inmutable cada voto, garantizando la transparencia y la resistencia a manipulaciones. También es donde se realiza el desencriptado de los votos y su recuento una vez la votación ha terminado.
 
 
-1.2. Capa de Presentación:
+1.2. **Capa de Presentación:**
+
 La interfaz de usuario proporciona una experiencia un poco amigable e intuitiva para votantes y administradores debido al uso de la interfaz de Django por defecto de administrador.
-1.3 Comunicación entre Módulos:
+
+1.3 **Comunicación entre Módulos:**
+
 La comunicación entre módulos se implementa mediante servicios web RESTful facilitando esta comunicación. Se prioriza la descentralización y la redundancia para garantizar la operatividad continua incluso en circunstancias adversas.
-1.4. Capa de Datos:
+
+1.4. **Capa de Datos:**
+
 La base de datos distribuida almacena de manera segura todos los datos electorales. Se implementan medidas de seguridad avanzadas para proteger la confidencialidad y la integridad de la información almacenada. Se usa PostgreSQL como tecnología de base de datos.
 
-2. Cambios Implementados para el Proyecto:
+2. **Cambios Implementados para el Proyecto:**
 
-2.1. Ampliación de tipos de votaciones:
+2.1. **Ampliación de tipos de votaciones:**
+
 En el marco de la evolución y mejora continua del Sistema de Gestión de Votaciones, se ha llevado a cabo una significativa ampliación en la diversidad de tipos de votaciones que la plataforma puede gestionar. Estas mejoras buscan adaptar el sistema a una gama más amplia de contextos electorales, promoviendo la flexibilidad y la personalización según las necesidades específicas de cada proceso de votación.
-2.1.1. Votación por Orden de Preferencia:
+
+2.1.1. **Votación por Orden de Preferencia:**
 
 La Votación por Orden de Preferencia es una modalidad que permite a los votantes clasificar las opciones según sus preferencias. En este tipo de votación, los participantes tienen la libertad de asignar un orden específico a las opciones disponibles. Cada opción recibe un rango, y la elección ganadora se determina considerando las preferencias de todos los votantes. Este enfoque es valioso en situaciones con múltiples candidatos o propuestas, ya que proporciona una representación más precisa de las preferencias de la comunidad.
 
-2.1.2. Votación con Opción de Sí o No:
+2.1.2. **Votación con Opción de Sí o No:**
 
 La Votación con Opción de Sí o No es una modalidad sencilla y directa que permite a los votantes expresar su posición sobre una única cuestión. En este tipo de votación, los participantes eligen entre dos opciones: "Sí" o "No". Este método es eficaz para consultas rápidas y decisiones binarias, proporcionando claridad en la elección de la comunidad.
 
-2.1.3. Votación con Comentario:
+2.1.3. **Votación con Comentario:**
 
 La Votación con Comentario permite a los votantes expresar su respuesta proporcionando un campo de texto para justificar su decisión. Cada participante tiene la opción de agregar comentarios que expliquen su perspectiva, ofreciendo una valiosa retroalimentación cualitativa que puede ser considerada en la evaluación de los resultados. Este enfoque fomenta la participación activa y facilita la comprensión de las razones detrás de las elecciones de la comunidad.
 
 Estas ampliaciones en los tipos de votaciones ofrecen una mayor diversidad y flexibilidad, permitiendo adaptar la plataforma a una variedad más amplia de contextos electorales. Desde decisiones complejas con múltiples opciones hasta consultas simples de "Sí" o "No", así como la posibilidad de recoger comentarios detallados, la plataforma ahora abarca un espectro más amplio de necesidades en procesos democráticos. Estas opciones permiten a los organizadores personalizar las votaciones según los requisitos específicos de cada situación, mejorando la adaptabilidad y utilidad general del sistema.
 
-2.2. Ampliacion del Módulo Postproc:
+2.2. **Ampliacion del Módulo Postproc:**
+
 El Módulo Postproc, que desempeña un papel crucial en la Plataforma de Gestión de Votaciones, ha experimentado una significativa ampliación para dar cabida a los nuevos tipos de votación introducidos en la versión mejorada del sistema. Además, se ha integrado un método adicional que convierte los datos desencriptados a formato ASCII, contribuyendo a facilitar su manejo y análisis.
 Esta ampliación del Módulo Postproc no solo refuerza la capacidad del sistema para gestionar tipos de votación más diversos, sino que también mejora la capacidad de análisis y presentación de resultados. La integración del método de conversión a ASCII agrega una capa adicional de flexibilidad y facilidad de manejo de datos, contribuyendo así a la eficiencia global de la Plataforma de Gestión de Votaciones Descentralizadas.
 
-2.3. Mejoras en la Interfaz de Usuario:
+2.3. **Mejoras en la Interfaz de Usuario:**
+
 Se han introducido mejoras en la interfaz de usuario mostrando datos a tiempo real para proporcionar retroalimentación clara al votante. Se ha optimizado la visualización de resultados añadiendo una seria de graficas para facilitar la interpretación de los datos electorales. También se ha extendido el soporte de las interfaces necesarias para los nuevos tipos de votación añadidos.
 
-2.4. Autenticación con Redes Sociales:
+2.4. **Autenticación con Redes Sociales:**
 
 Como parte de la mejora continua de la Plataforma de Gestión de Votaciones, se ha implementado la funcionalidad de autenticación con redes sociales. Esta adición ofrece a los usuarios una opción conveniente y segura para acceder a la plataforma utilizando sus cuentas en redes sociales existentes. Esta mejora no solo simplifica el proceso de autenticación, sino que también amplía las opciones disponibles para los votantes, mejorando la accesibilidad y la participación.
 
@@ -125,7 +134,7 @@ Mayor Accesibilidad y Participación:
 
 Al ofrecer la opción de autenticación con redes sociales, la plataforma se vuelve más accesible para una audiencia más amplia. Los usuarios que prefieren utilizar sus cuentas de redes sociales existentes pueden hacerlo fácilmente, fomentando una participación más activa en los procesos de votación.
 
-2.5. Gestión de la Interfaz del Censo:
+2.5. **Gestión de la Interfaz del Censo:**
 
 Dentro del continuo desarrollo de la Plataforma de Gestión de Votaciones Descentralizadas, se ha implementado una mejora sustancial en la gestión de la interfaz del censo. Esta ampliación tiene como objetivo facilitar la administración y consulta del censo electoral, brindando a los administradores y votantes una experiencia más intuitiva y eficiente.
 
@@ -133,12 +142,13 @@ Esta mejora en la gestión de la interfaz del censo no solo simplifica la admini
 
 
 
-2.6. Ampliacion del módulo Store:
+2.6. **Ampliacion del módulo Store:**
+
 Como parte de la evolución constante de la Plataforma de Gestión de Votaciones, se ha llevado a cabo una expansión integral en el Módulo Store para incorporar y gestionar todos los tipos de votación introducidos en la versión mejorada del sistema. Esta implementación fortalece la capacidad del sistema para almacenar y recuperar de manera eficiente datos diversos, garantizando la integridad y accesibilidad de la información de votación.
 
 La implementación integral de todos los tipos de votación en el Módulo Store representa un paso fundamental para garantizar la cohesión y eficiencia del sistema. Al organizar y gestionar datos diversificados de manera efectiva, esta mejora contribuye a una infraestructura robusta que respalda la complejidad y diversidad de los procesos de votación, asegurando la confiabilidad y la integridad de la información almacenada.
 
-Conclusión:
+**Conclusión:**
 
 La Plataforma de Gestión de Votaciones, con sus módulos funcionales mejorados, representa una solución avanzada para la organización de procesos electorales seguros y eficientes. La implementación de cambios clave ha fortalecido la seguridad, eficiencia y confiabilidad del sistema, posicionándolo como una herramienta integral para promover la transparencia y la participación activa en los procesos democráticos.
 
