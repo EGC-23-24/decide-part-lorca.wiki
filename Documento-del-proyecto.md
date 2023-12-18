@@ -218,7 +218,58 @@ Reconociendo la importancia de la interacción human, hemos adoptado la práctic
 Para asegurar una colaboración efectiva y proporcionar un espacio para abordar asuntos específicos de cada grupo, hemos implementado reuniones solicitadas por cada grupo. Estas reuniones permiten que cada equipo se reúna según sus necesidades, ya sea para discutir el progreso de sus tareas, abordar desafíos específicos o planificar estrategias para futuras etapas del proyecto. Al fomentar estas reuniones específicas por grupo, se promueve una comunicación más detallada y personalizada, asegurando que cada equipo tenga la oportunidad de expresar sus inquietudes y recibir orientación según sea necesario. 
 
 
+## Entorno de desarrollo
 
+En el marco de nuestro proyecto, conformado por un equipo de doce personas, se ha adoptado una diversidad de enfoques en cuanto a la configuración de los entornos de desarrollo y las herramientas utilizadas. Este panorama heterogéneo refleja la flexibilidad y adaptabilidad de nuestro equipo para satisfacer las necesidades individuales de cada miembro. En este sentido, se han identificado tres enfoques principales en la elección de sistemas operativos y entornos de desarrollo, cada uno con sus propias ventajas y consideraciones. 
+
+Algunos de nuestros compañeros han optado por implementar máquinas virtuales que ejecutan la última versión de Ubuntu, la 22.04.3 LTS. Esta elección proporciona un ambiente aislado y replicable, lo que facilita la consistencia en el desarrollo y la eliminación de posibles conflictos entre dependencias. Las máquinas virtuales ofrecen una solución robusta para garantizar que todos los miembros del equipo trabajen en un entorno homogéneo. 
+
+Por otro lado, algunos integrantes han decidido utilizar una partición en su disco duro para alojar el sistema operativo Ubuntu 22.04.3 LTS. Este enfoque puede ser más eficiente en términos de recursos y proporciona un acceso más directo al sistema operativo subyacente. Sin embargo, la gestión de dependencias y la consistencia del entorno pueden requerir una atención adicional para evitar posibles conflictos. 
+
+Una tercera opción adoptada por algunos miembros del equipo es la utilización de Codespaces o Windows Subsystem for Linux 2 (WSL2). Estas tecnologías permiten ejecutar un entorno de desarrollo de Linux directamente en el sistema operativo principal, ya sea en un entorno basado en la nube o en una máquina local. Esta opción ofrece una integración más estrecha con el sistema operativo principal y puede simplificar la gestión de recursos, aunque puede requerir configuraciones adicionales para asegurar la coherencia en todo el equipo. 
+
+Independientemente del enfoque elegido, todos los miembros del equipo han acordado el uso de Visual Studio Code en su versión 1.83.1 como entorno de desarrollo integrado (IDE). Esta elección común proporciona una base sólida para la colaboración, ya que todos los desarrolladores pueden aprovechar las mismas herramientas y características. Además, la extensión de Python v2023.22.1 y Pylance v2023.12.1 se ha convertido en un estándar para garantizar la compatibilidad y la eficiencia en el desarrollo de aplicaciones Python. 
+
+En cuanto a las tecnologías y bibliotecas utilizadas en el desarrollo, se ha establecido un conjunto de dependencias esenciales para arrancar el sistema y sus subsistemas relacionados. La elección de Django 4.1 como marco de desarrollo web refleja la preferencia por un marco robusto y versátil para la construcción de aplicaciones web. Entre las dependencias clave se incluyen pycryptodome 3.15.0, djangorestframework 3.14.0, django-cors-headers 3.13.0, requests 2.28.1, django-filter 22.1, psycopg2 2.9.4, pynose 1.4.8, coverage 6.5.0, jsonnet 0.18.0, django-nose 1.4.6, django-rest-swagger 2.2.0, selenium 4.7.2, dj-database-url 2.1.0, whitenoise 6.5.0, gunicorn 21.2.0, social-auth-app-django 5.4.0, social-auth-core 4.5.0 y openpyxl 3.1.2. 
+
+La elección de PostgreSQL 14.9 como sistema de gestión de bases de datos subraya la preferencia por una solución robusta y de código abierto. La inclusión de estas dependencias es crucial para garantizar la coherencia en el desarrollo y facilitar la colaboración entre los miembros del equipo. La versión específica de cada dependencia se ha estandarizado para evitar posibles discrepancias que podrían surgir al trabajar con diferentes versiones de las bibliotecas. 
+
+En conclusión, la diversidad en las elecciones de entornos de desarrollo y tecnologías dentro de nuestro equipo refleja la flexibilidad y la adaptabilidad de cada miembro. La adopción de máquinas virtuales, particiones en el disco duro, Codespaces o WSL2 demuestra la capacidad del equipo para adaptarse a las preferencias individuales y a los requisitos específicos de cada proyecto. La estandarización en el uso de Visual Studio Code y las versiones específicas de las dependencias aseguran una base común para la colaboración efectiva en el desarrollo de nuestro proyecto. 
+
+## Ejercicio propuesta de cambio
+
+En nuestro proyecto tuvimos la idea de desarrollar una funcionalidad que permitiera crear una votación con diversos tipos de preguntas. Desgraciadamente, no pudimos completar su desarrollo, pero si tuviéramos que implementarlo al completo, estos habrían sido los pasos: 
+
+    Dado que el cambio implicaría la modificación de varios módulos del proyecto django, procederíamos a la creación de una Issue con la etiqueta de “epic” en GitHub y asignándosela a la persona que tenga que desarrollarla junto con la etiqueta del grupo al que pertenece, además de “new feature”. 
+
+    Creación de una rama épica desde develop con la siguiente estructura: epic/funcionalidad-modulo, donde funcionalidad es lo que tiene que implementar el compañero y módulo, la aplicación del proyecto Django al que pertenece el cambio. 
+
+    Creación de una rama de tipo feature desde la épica creada anteriormente, siguiendo el mismo patrón que con la rama épica. 
+
+    En el entorno de desarrollo que esté usando el compañero, se abre una consola y ejecuta los siguientes comandos: 
+
+    git branch –a 
+
+    git switch develop 
+
+    git fetch origin develop 
+
+    git pull 
+
+    git switch feature/funcionalidad-modulo 
+
+
+    A partir de la rama feature empezaría a picar código hasta que terminara su tarea. Una tarea se considera terminada cuando a nivel funcional responde como se espera (ejecutando ./manage.py runserver y poniendo http://localhost:8000/ en el navegador para comprobar lo que sea necesario) y además el compañero ha creado las pruebas correspondientes (en este caso podrían ser de vista dinámicas, es decir, usando selenium) y al ejecutarlas, la funcionalidad pasa las pruebas (ejecutando ./manage.py test –v 2). 
+
+
+    Si todo lo anterior ha funcionado correctamente primero se debería hacer un commit con los cambios en la funcionalidad (git add . ; git commit –m “feat: Multiple questions voting #ID” donde ID denota el número de Issue asociada al commit; git push origin feature/funcionalidad-modulo) y luego otro con los tests (git add . ; git commit –m “feat: Multiple questions voting tests #ID”; git push origin feature/funcionalidad-modulo) 
+
+
+    Hecho esto, es hora de crear una pull request hacia la rama épica en GitHub con estos cambios, poniendo como título “Feature/Multiple questions voting” y si es necesario agregando una descripción que contenga un paso a paso de cómo funcionan los nuevos cambios en la aplicación decide incluyendo imágenes que faciliten la tarea de la comprobación. Además, el compañero debe etiquetar la pull request con la etiqueta “ready” para que se ejecute la integración continua que tenemos configurada en el proyecto. Si la build es exitosa y no hay fallos, otros compañeros deben revisar esos cambios y aceptar la pull request. Habría que seguir el mismo procedimiento, pero haciendo una pull request hacia develop. Una vez aprobado el cambio por dos compañeros, se fusiona el código con develop resolviendo si es necesario los conflictos.
+
+## Conclusiones y trabajo futuro
+
+A modo de conclusión, comentar de forma sincera y honesta la disconformidad completa del grupo con la forma de evaluación práctica actualmente. Consideramos que decide necesita ser modificado o sustituido por un software más manipulable/extensible. Haciendo retrospectiva, algunos del grupo han tenido más problemas que otros para seguir la metodología definida, pero finalmente se ha conseguido entregar un producto coherente y homogéneo. Además, al ser dos grupos, la gestión de dichos grupos y conseguir avanzar de forma continuada en el tiempo es una tarea considerablemente complicada. Por último, mencionar que este proyecto ha sido motivo de conflicto a lo largo del avance del proyecto pero consideramos que se ha alcanzado la entrega final habiendo transformado los conflictos en experiencias y en anécdotas (Incluidas en el Github Pages). 
  
 
  
