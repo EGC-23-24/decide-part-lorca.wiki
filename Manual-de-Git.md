@@ -1,4 +1,4 @@
-<h5 align="center">Por Álvaro Bernal Caunedo y Joaquín Martín Acuña</h5>
+<p align="center">Por Álvaro Bernal Caunedo y Joaquín Martín Acuña</p>
 
 ### Copiar commits de otras ramas
 #### 1.1. Prerequisitos
