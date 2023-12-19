@@ -29,7 +29,7 @@
 | Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|14|Implementación de multiple choice en Voting y Booth|
 |Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|2|Impementación del comment questions en el módulo voting|
 |Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31|3772|6|13|Interfaz de multiple questions módulo booth|
-|Delgado Pallares, David (https://github.com/davdelpal1)|50|26|1940|23|0|Gestión de la interfaz del censo|
+|Delgado Pallares, David (https://github.com/davdelpal1)|50|26|1940|23|6|Gestión de la interfaz del censo|
 |Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45|700|21|11|Autenticación con redes sociales|
 |García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|Implementación del voto por preferencia en el módulo Voting|
 |García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|Interfaz de listado de votaciones de cada usuario|
