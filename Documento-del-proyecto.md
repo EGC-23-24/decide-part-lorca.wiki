@@ -29,8 +29,8 @@
 | Benítez Ruis Díaz, Francisco Sebastián (https://github.com/sebasruii)|65|27|400|8|14|Implementación de multiple choice en Voting y Booth|
 |Bernal Caunedo, Álvaro Jesús (https://github.com/alvarobernal2412)|70|90|650|14|2|Impementación del comment questions en el módulo voting|
 |Campos Mejías, Gonzalo (https://github.com/goncammej)|70|31| |6|13|Interfaz de multiple questions módulo booth|
-|Delgado Pallares, David (https://github.com/davdelpal1)|50|26| |23|0|Gestión de la interfaz del censo|
-|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45||21|11|Autenticación con redes sociales|
+|Delgado Pallares, David (https://github.com/davdelpal1)|50|26|1940|23|0|Gestión de la interfaz del censo|
+|Gallardo Pelayo, Alejandro (https://github.com/Thealean28)|60|45|700|21|11|Autenticación con redes sociales|
 |García Berdejo, José María (https://github.com/josgarber6)|60|33|1000|16|12|Implementación del voto por preferencia en el módulo Voting|
 |García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|Interfaz de listado de votaciones de cada usuario|
 |Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|configurador para el administrador|
@@ -68,14 +68,16 @@ El sistema de votaciones es una aplicación web que tiene como objetivo facilita
 
 El producto se compone de diversos módulos funcionales que abarcan áreas clave de la votación electoral. Entre ellos se incluyen:
 
--	Modulo Booth: se encarga de gestionar las estaciones de votación y facilitar la emisión de votos. Implementa protocolos de seguridad para garantizar la autenticidad del votante y la integridad del voto, además de asignar recursos de manera eficiente para minimizar el tiempo de espera.
+-	Módulo Booth: se encarga de gestionar las estaciones de votación y facilitar la emisión de votos. Implementa protocolos de seguridad para garantizar la autenticidad del votante y la integridad del voto, además de asignar recursos de manera eficiente para minimizar el tiempo de espera.
 -	
--	Modulo Census: administra el registro de votantes, verificando la elegibilidad y garantizando que cada votante tenga derecho a participar en el proceso electoral.
--	Modulo MixNet: facilita la transmisión segura de votos entre las estaciones de votación y el sistema central. Implementa técnicas de mezcla de votos para preservar el anonimato del votante y asegurar la confidencialidad de la elección.
--	Modulo Postproc: se encarga de realizar el recuento y verificación de votos de manera automatizada. Aplica algoritmos avanzados para garantizar la precisión y la integridad del resultado electoral, proporcionando información confiable en tiempo real.
--	Modulo Store: gestiona el almacenamiento seguro de datos electorales, incluyendo la información del censo, los votos emitidos y los resultados finales. Utiliza tecnologías de almacenamiento distribuido para garantizar la resistencia a fallos y la disponibilidad continua de la información.
--	Modulo Visualizer: ofrece herramientas de visualización interactivas para representar gráficamente los resultados electorales. Permite a los administradores y votantes explorar y comprender fácilmente los datos generados durante el proceso de votación.
--	Modulo Voting: implementa un sistema de votación. Utiliza algoritmos de consenso para registrar de manera inmutable cada voto, garantizando la transparencia y la resistencia a manipulaciones. También es donde se realiza el desencriptado de los votos y su recuento una vez la votación ha terminado.
+-	Módulo Census: administra el registro de votantes, verificando la elegibilidad y garantizando que cada votante tenga derecho a participar en el proceso electoral.
+-	Módulo MixNet: facilita la transmisión segura de votos entre las estaciones de votación y el sistema central. Implementa técnicas de mezcla de votos para preservar el anonimato del votante y asegurar la confidencialidad de la elección.
+-	Módulo Postproc: se encarga de realizar el recuento y verificación de votos de manera automatizada. Aplica algoritmos avanzados para garantizar la precisión y la integridad del resultado electoral, proporcionando información confiable en tiempo real.
+-	Módulo Store: gestiona el almacenamiento seguro de datos electorales, incluyendo la información del censo, los votos emitidos y los resultados finales. Utiliza tecnologías de almacenamiento distribuido para garantizar la resistencia a fallos y la disponibilidad continua de la información.
+-	Módulo Visualizer: ofrece herramientas de visualización interactivas para representar gráficamente los resultados electorales. Permite a los administradores y votantes explorar y comprender fácilmente los datos generados durante el proceso de votación.
+-	Módulo Voting: implementa un sistema de votación. Utiliza algoritmos de consenso para registrar de manera inmutable cada voto, garantizando la transparencia y la resistencia a manipulaciones. También es donde se realiza el desencriptado de los votos y su recuento una vez la votación ha terminado.
+- Módulo Authentication: Encargado de garantizar la autenticidad y seguridad en el acceso a las funcionalidades críticas del sistema. Este módulo juega un papel fundamental en la protección de la integridad del proceso electoral y la validación de la identidad de los usuarios.
+
 
 
 1.2. **Capa de Presentación:**
