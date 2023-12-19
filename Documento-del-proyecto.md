@@ -21,6 +21,7 @@
 # Enlaces de interés:
 * [repositorio de código](https://github.com/EGC-23-24/decide-part-lorca)
 * [sistema desplegado](https://decide-part-lorca.onrender.com/)
+* [GitHub Insights](https://github.com/EGC-23-24/decide-part-lorca/pulse)
 
 ## Indicadores del Proyecto
 
