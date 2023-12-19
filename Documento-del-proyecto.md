@@ -35,7 +35,7 @@
 |García Ruíz, Manuel (https://github.com/mangarrui)|60|22|600|9|11|Interfaz de listado de votaciones de cada usuario|
 |Gónzalez Frías, Álvaro (https://github.com/alvgonfri)|65|72|1200|52|11|configurador para el administrador|
 |Jímenez del Villar, Juan Antonio (https://github.com/JuanAntonioJimenezdelVillar)|60|24|350|5|13|Soportar todos los tipos de votaciones en el postprocesado|
-|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23| |11|8|Implementación del voto si/no|
+|López-Benjumea Novella, Alberto Miguel (https://github.com/alblopnov)|55|23|270|11|8|Implementación del voto si/no|
 |Martín Acuña, Joaquín (https://github.com/jmartinacu)|70|67|700|11|17|Implementación de todos los tipos de votación en el módulo store|
 |Medina Durán, Alejandro (https://github.com/alejandromd)|60|53|725|13|16|Mostrar datos en tiempo real en visualizer|
 
